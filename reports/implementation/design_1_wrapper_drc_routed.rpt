@@ -1,0 +1,528 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Sun Jul 26 15:11:53 2026
+| Host         : DESKTOP-EGVVTH0 running 64-bit major release  (build 9200)
+| Command      : report_drc -file design_1_wrapper_drc_routed.rpt -pb design_1_wrapper_drc_routed.pb -rpx design_1_wrapper_drc_routed.rpx
+| Design       : design_1_wrapper
+| Device       : xc7z010clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 98
++--------+----------+------------------------+--------+
+| Rule   | Severity | Description            | Checks |
++--------+----------+------------------------+--------+
+| DPIP-1 | Warning  | Input pipelining       | 68     |
+| DPOP-1 | Warning  | PREG Output pipelining | 2      |
+| DPOP-2 | Warning  | MREG Output pipelining | 28     |
++--------+----------+------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_ab_s6_reg input design_1_i/accelerator_0/inst/u_shared_mac48/sum_ab_s6_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_ab_s6_reg input design_1_i/accelerator_0/inst/u_shared_mac48/sum_ab_s6_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[0]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[10] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[10]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[11] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[11]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[12] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[12]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[13] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[13]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[14] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[14]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[15] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[15]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[16] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[16]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[17] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[17]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[18] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[18]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[19] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[19]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[1]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[20] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[20]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[21] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[21]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#17 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[22] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[22]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#18 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[23] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[23]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#19 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[2]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#20 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[3] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[3]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#21 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[4] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[4]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#22 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[5] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[5]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#23 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[6] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[6]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#24 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[7] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[7]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#25 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[8] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[8]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#26 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[9] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s2_reg[9]/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#27 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#28 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#29 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[10] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[10]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#30 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[10] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[10]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#31 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[11] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[11]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#32 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[11] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[11]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#33 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#34 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#35 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#36 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#37 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[3] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[3]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#38 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[3] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[3]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#39 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[4] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[4]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#40 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[4] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[4]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#41 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[5] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[5]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#42 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[5] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[5]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#43 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[6] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[6]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#44 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[6] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[6]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#45 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[7] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[7]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#46 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[7] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[7]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#47 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[8] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[8]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#48 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[8] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[8]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#49 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[9] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[9]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#50 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[9] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s3_reg[9]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#51 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#52 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#53 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#54 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#55 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#56 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#57 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[3] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[3]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#58 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[3] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[3]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#59 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[4] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[4]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#60 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[4] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[4]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#61 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[5] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[5]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#62 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[5] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s4_reg[5]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#63 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#64 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[0] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#65 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#66 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[1] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#67 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#68 Warning
+Input pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[2] input design_1_i/accelerator_0/inst/u_shared_mac48/sum_s5_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10 output design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10__0 output design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[11] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[11]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[13] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[13]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[15] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[15]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[17] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[17]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#5 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[19] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[19]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#6 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[1] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[1]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#7 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[21] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[21]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#8 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[23] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[23]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#9 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[25] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[25]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#10 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[27] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[27]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#11 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[29] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[29]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#12 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[31] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[31]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#13 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[33] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[33]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#14 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[35] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[35]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#15 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[37] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[37]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#16 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[39] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[39]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#17 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[3] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[3]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#18 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[41] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[41]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#19 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[43] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[43]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#20 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[45] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[45]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#21 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[47] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[47]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#22 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[5] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[5]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#23 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[7] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[7]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#24 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[9] multiplier stage design_1_i/accelerator_0/inst/u_shared_mac48/product_s1_reg[9]/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#25 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10 multiplier stage design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#26 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10__0 multiplier stage design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s10__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#27 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s1_reg multiplier stage design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s1_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#28 Warning
+MREG Output pipelining  
+DSP design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s1_reg__0 multiplier stage design_1_i/accelerator_0/inst/u_shared_requant_pipeline/product_s1_reg__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+

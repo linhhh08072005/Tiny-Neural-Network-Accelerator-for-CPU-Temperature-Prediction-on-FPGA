@@ -1,0 +1,35 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/accelerator_conv12_top_mac48_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module accelerator_conv12_top_mac48_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/bram1024_param_read_adapter_bd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bram1024_param_read_adapter_bd
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/bram128_feature_adapter_bd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bram128_feature_adapter_bd
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/conv12_controller_mac48_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv12_controller_mac48_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/conv1d_window_buffer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv1d_window_buffer
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/fc_output_packer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fc_output_packer
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/fc_vector_buffer_64.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fc_vector_buffer_64
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/feature_reader_128.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module feature_reader_128
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/feature_writer_128.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module feature_writer_128
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/gap1d_u8_32_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gap1d_u8_32_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/last1d_u8_32_stream.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module last1d_u8_32_stream
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/maxpool1d_2x2_u8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module maxpool1d_2x2_u8
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/shared_mac_array_48_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shared_mac_array_48_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/shared_output_packer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shared_output_packer
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/zybo_acc_32bit_addr_full_source_v2/rtl/shared_requant_s8_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shared_requant_s8_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/AI_FPGA/tb_accelerator_mac48_python_match_selfcheck.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_accelerator_mac48_pipeline_all
+WARNING: [VRFC 10-3380] identifier 'total_errors' is used before its declaration [D:/AI_FPGA/tb_accelerator_mac48_python_match_selfcheck.v:322]
+WARNING: [VRFC 10-3380] identifier 'total_errors' is used before its declaration [D:/AI_FPGA/tb_accelerator_mac48_python_match_selfcheck.v:328]
+WARNING: [VRFC 10-3380] identifier 'total_errors' is used before its declaration [D:/AI_FPGA/tb_accelerator_mac48_python_match_selfcheck.v:334]

@@ -1,0 +1,64 @@
+Time resolution is 1 ps
+SELF PARAM REQUEST: addr=00000000 line=0 next_data=a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0
+SELF PARAM REQUEST: addr=00000010 line=1 next_data=b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1
+SELF PARAM REQUEST: addr=00000020 line=2 next_data=c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2
+SELF PARAM REQUEST: addr=00000030 line=3 next_data=d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3
+SELF PARAM REQUEST: addr=00000040 line=4 next_data=e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4
+SELF PARAM REQUEST: addr=00000050 line=5 next_data=f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5
+SELF PARAM REQUEST: addr=00000060 line=6 next_data=96969696969696969696969696969696
+SELF PARAM REQUEST: addr=00000070 line=7 next_data=87878787878787878787878787878787
+SELF PARAM EXPECTED       = 8787878787878787878787878787878796969696969696969696969696969696f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0
+PASS: PARAM adapter 8 x 128 -> 1024 ordering.
+============================================================
+SAFE STAGE-BY-STAGE SELF-CHECK START
+cases=3 seed=0x48a12026
+Random: input + all weights + all biases
+Golden: Conv1/Pool/Conv2/GAP/LAST/FC1/FC2
+============================================================
+CASE 0 FC2 EXP: 2, -2, -2, 0, -1, 1, -2, 1, -1, 0 
+CASE 0 FC2 GOT: 2, -2, -2, 0, -1, 1, -2, 1, -1, 0 
+------------------------------------------------------------
+CASE 0 STAGE SUMMARY
+Conv2 stream : PASS (0)
+GAP output   : PASS (0)
+LAST output  : PASS (0)
+Feature64    : PASS (0)
+FC1 ACC      : PASS (0)
+FC1 output   : PASS (0)
+FC2 ACC      : PASS (0)
+FC2 output   : PASS (0)
+------------------------------------------------------------
+CASE 0 PASS | cycles=93164 | packed=00ff01fe01ff00fefe02
+CASE 1 FC2 EXP: 2, -1, 0, -2, -1, 2, -2, 1, -1, -1 
+CASE 1 FC2 GOT: 2, -1, 0, -2, -1, 2, -2, 1, -1, -1 
+------------------------------------------------------------
+CASE 1 STAGE SUMMARY
+Conv2 stream : PASS (0)
+GAP output   : PASS (0)
+LAST output  : PASS (0)
+Feature64    : PASS (0)
+FC1 ACC      : PASS (0)
+FC1 output   : PASS (0)
+FC2 ACC      : PASS (0)
+FC2 output   : PASS (0)
+------------------------------------------------------------
+CASE 1 PASS | cycles=93164 | packed=ffff01fe02fffe00ff02
+CASE 2 FC2 EXP: 2, 0, 1, 0, -1, 1, 1, 0, 2, 0 
+CASE 2 FC2 GOT: 2, 0, 1, 0, -1, 1, 1, 0, 2, 0 
+------------------------------------------------------------
+CASE 2 STAGE SUMMARY
+Conv2 stream : PASS (0)
+GAP output   : PASS (0)
+LAST output  : PASS (0)
+Feature64    : PASS (0)
+FC1 ACC      : PASS (0)
+FC1 output   : PASS (0)
+FC2 ACC      : PASS (0)
+FC2 output   : PASS (0)
+------------------------------------------------------------
+CASE 2 PASS | cycles=93164 | packed=0002000101ff00010002
+============================================================
+PASS: ALL 3 FULL-RANDOM CASES PASSED
+============================================================
+$finish called at time : 2795715 ns : File "D:/AI_FPGA/tb_accelerator_mac48_python_match_selfcheck.v" Line 1276
+INFO: xsimkernel Simulation Memory Usage: 17972 KB (Peak: 17972 KB), Simulation CPU Usage: 10171 ms

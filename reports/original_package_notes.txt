@@ -1,0 +1,18 @@
+ZYBO ACC — FULL PACKAGE V2
+
+Use for a NEW project:
+  source tcl/create_zybo_acc_bd_32bit_byte_addr_fixed.tcl
+
+Current address format:
+- BMG Enable_32bit_Address = true
+- ADDRA/ADDRB = 31:0 byte addresses
+- No xlslice address conversion
+- Feature adapter passes acc_raddr/acc_waddr directly
+- PARAM adapter passes acc_addr directly and increments 16 bytes per 128-bit beat
+
+BRAM sizes:
+- A: 8 KB, Port A 32-bit x 2048, Port B 128-bit
+- B: 8 KB, Port A 32-bit x 2048, Port B 128-bit
+- PARAM: 16 KB, Port A 32-bit x 4096, Port B 128-bit
+
+Use restore_existing_project_32bit_byte_addr.tcl only to repair an already-open project.

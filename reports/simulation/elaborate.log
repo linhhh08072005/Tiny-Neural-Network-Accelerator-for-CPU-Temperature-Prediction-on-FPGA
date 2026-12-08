@@ -1,0 +1,29 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_accelerator_mac48_pipeline_all_behav xil_defaultlib.tb_accelerator_mac48_pipeline_all xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.feature_reader_128
+Compiling module xil_defaultlib.feature_writer_128
+Compiling module xil_defaultlib.conv1d_window_buffer(CH=16)
+Compiling module xil_defaultlib.fc_vector_buffer_64
+Compiling module xil_defaultlib.shared_mac_array_48_pipeline
+Compiling module xil_defaultlib.shared_requant_s8_pipeline
+Compiling module xil_defaultlib.shared_output_packer
+Compiling module xil_defaultlib.maxpool1d_2x2_u8
+Compiling module xil_defaultlib.gap1d_u8_32_pipeline
+Compiling module xil_defaultlib.last1d_u8_32_stream
+Compiling module xil_defaultlib.fc_output_packer
+Compiling module xil_defaultlib.conv12_controller_mac48_pipeline
+Compiling module xil_defaultlib.accelerator_conv12_top_mac48_pip...
+Compiling module xil_defaultlib.bram128_feature_adapter_bd
+Compiling module xil_defaultlib.bram1024_param_read_adapter_bd
+Compiling module xil_defaultlib.tb_accelerator_mac48_pipeline_al...
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_accelerator_mac48_pipeline_all_behav
