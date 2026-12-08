@@ -28,8 +28,8 @@ Input (100 x 12)
 - Pipelined requantization uses a signed multiplier, configurable shift, round-to-nearest (ties away from zero), and saturation. ReLU outputs are clamped to 0..127; signed linear outputs to -127..127.
 - FSM-based sequencing, sliding-window input, shared output packing, streaming GAP and LAST extraction.
 - Two 8 KiB feature BRAMs and a 16 KiB parameter BRAM; 32-bit ARM-facing and 128-bit accelerator-facing ports.
-- The controller waits for results between MAC requests; the eight-cycle datapath latency is not the complete network latency.
-
+- The controller waits for results between MAC requests; the eight-cycle datapath latency is not the complete network latency
+![Accelerator Architecture](architecture.png)
 ## ARM Memory Map
 
 | Region | Base address | Size |
