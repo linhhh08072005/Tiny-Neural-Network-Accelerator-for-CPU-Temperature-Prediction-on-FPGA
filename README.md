@@ -113,4 +113,5 @@ Verilog HDL, AMD Vivado 2025.1, XSim, Zynq-7000, Digilent Zybo Z7-10.
 
 ## Author
 
-Nguyen Tuan Anh
+Nguyen Trinh Khanh Linh
+
